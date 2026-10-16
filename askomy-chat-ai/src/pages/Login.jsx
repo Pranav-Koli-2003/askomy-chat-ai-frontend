@@ -3,7 +3,8 @@ import React, { useState } from 'react';
 import { create_account } from '../api/api_link';
 import Login_token from '../components/Login_token';
 import { useNavigate } from 'react-router-dom';
-
+import './Login.css'
+import { toast } from 'react-toastify';
 
 function Login() {
     const [user_name, setUser_name] = useState("");
@@ -25,15 +26,13 @@ function Login() {
             const response = await create_account(data);
             console.log(response.message)
             if (response.value == 'True'){
-                alert(response.message)
-                setTimeout(() => {
+                toast.success(response.message)
                 setPage(false);
-            }, 1500);
             }
             setUser_message(response.message)
         }
         catch (error) {
-           console.log(error.message)
+           toast.error(error.message)
         }
     }
     async function login_user(e) {

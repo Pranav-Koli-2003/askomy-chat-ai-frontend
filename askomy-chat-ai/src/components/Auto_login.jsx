@@ -1,40 +1,40 @@
-import { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
-import { verify_user } from '../api/api_link';
-import Welcome from './welcome';
-
+import { useEffect } from "react";
+import { useNavigate } from "react-router-dom";
+import { verify_user } from "../api/api_link";
+import { deleteToken, getToken, getTokenExpiry } from "../api/token";
 
 function Auto_login() {
   const navigate = useNavigate();
-  const [userName, setUserName] = useState("");
-  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    let active = true;
     async function checkToken() {
+      const { access } = getToken();
+      if (!access) {
+        navigate("/Login", { replace: true });
+        return;
+      }
       try {
-        const check_token = await verify_user();   //  await
-
-        if (check_token?.user_verified === "True") {
-          setUserName(check_token.user_name);
-          navigate('/askomy_ai');                  //  inside useEffect
+        const result = await verify_user();
+        if (!active) return;
+        if (result?.user_verified === "True") {
+          navigate("/Askomy_Ai", { replace: true });
         } else {
-          navigate('/Login');
+          deleteToken();
+          navigate("/Login", { replace: true });
         }
-      } catch (err) {
-        console.error(err);
-        navigate('/Login');
-      } finally {
-        setLoading(false);
+      } catch (error) {
+        if (active) {
+          deleteToken();
+          navigate("/Login", { replace: true });
+        }
       }
     }
-
     checkToken();
-  }, [navigate]);   // ✅ dependencies listed
+    return () => { active = false; };
+  }, [navigate]);
 
-  if (loading) return <h1>Loading...</h1>;
-
-  // Only reaches here if navigation didn't happen for some reason
-  return <h1>Loading...</h1>;
+  return <h2>Checking login...</h2>;
 }
 
 export default Auto_login;
