@@ -1,7 +1,6 @@
-import React, { cache, useState } from 'react'
 import { user_login } from '../api/api_link'
-import { getToken, saveToken } from '../api/token';
-
+import { saveToken } from '../api/token';
+import { toast } from 'react-toastify';
 
 async function Login_token(data,navigate) {
     
@@ -14,14 +13,15 @@ async function Login_token(data,navigate) {
       saveToken(token)
 
       // login message
-      alert(user_verify.message);
+      
+      toast.success(user_verify.message)
       // go to askomy chat page
-      navigate('/askomy_ai'); 
+      navigate('/Askomy_Ai', { replace: true }); 
 
       return user_verify.message;
     }
     else{
-        alert(user_verify.message);
+        toast.error(user_verify.message);
         return user_verify.message
     }   
   
