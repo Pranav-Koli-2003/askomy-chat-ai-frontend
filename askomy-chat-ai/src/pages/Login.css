@@ -1,7 +1,7 @@
-
 /* Main page */
 #login,
 #create_account {
+    color-scheme: dark;
     width: 100%;
     max-width: 400px;
     margin: 60px auto;
@@ -12,10 +12,10 @@
     flex-direction: column;
     gap: 17px;
 
-    background: rgba(255, 255, 255, 0.95);
-    border: 1px solid rgba(139, 92, 246, 0.2);
+    background: rgba(33, 34, 41, 0.95);
+    border: 1px solid rgba(157, 143, 255, 0.25);
     border-radius: 22px;
-    box-shadow: 0 15px 45px rgba(82, 103, 237, 0.15);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.45);
 
     animation: formEnter 0.6s ease both;
     transition: box-shadow 0.3s ease, transform 0.3s ease;
@@ -23,19 +23,19 @@
 
 #login:hover,
 #create_account:hover {
-    box-shadow: 0 20px 55px rgba(82, 103, 237, 0.23);
+    box-shadow: 0 20px 55px rgba(82, 103, 237, 0.28);
 }
 
 /* Heading */
-#login h2,
-#create_account h2 {
+#login h1,h3
+#create_account ,h1,h3 {
     margin: 0 0 8px;
     text-align: center;
     font-size: 28px;
     font-weight: 750;
     letter-spacing: -0.7px;
 
-    background: linear-gradient(135deg, #8b5cf6, #5267ed);
+    background: linear-gradient(135deg, #a78bfa, #7c8cff);
     background-clip: text;
     -webkit-background-clip: text;
     color: transparent;
@@ -48,12 +48,12 @@
     padding: 14px 15px;
     box-sizing: border-box;
 
-    border: 1px solid #e2e3ed;
+    border: 1px solid #383a46;
     border-radius: 12px;
     outline: none;
 
-    background: #f8f9ff;
-    color: #25243a;
+    background: #17181c;
+    color: #ececf1;
     font-size: 15px;
 
     transition: border-color 0.25s ease,
@@ -64,22 +64,22 @@
 
 #login input:focus,
 #create_account input:focus {
-    background: #fff;
-    border-color: #8b5cf6;
-    box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.13);
+    background: #1c1d24;
+    border-color: #9d8fff;
+    box-shadow: 0 0 0 4px rgba(157, 143, 255, 0.2);
     transform: translateY(-2px);
 }
 
 #login input::placeholder,
 #create_account input::placeholder {
-    color: #9698aa;
+    color: #858896;
 }
 
 /* Status message */
 #login > p:first-of-type,
 #create_account > p:first-of-type {
     margin: 0;
-    color: #5267ed;
+    color: #93a2ff;
     font-size: 13px;
     overflow-wrap: anywhere;
 }
@@ -87,7 +87,7 @@
 /* Account switch text */
 #login p,
 #create_account p {
-    color: #6c6c80;
+    color: #a4a7b5;
     font-size: 13px;
     line-height: 1.6;
 }
@@ -95,7 +95,7 @@
 #login span,
 #create_account span {
     margin-left: 5px;
-    color: #7655e9;
+    color: #a996ff;
     font-weight: 700;
     cursor: pointer;
     transition: color 0.2s ease;
@@ -103,7 +103,7 @@
 
 #login span:hover,
 #create_account span:hover {
-    color: #ed5b9b;
+    color: #ff7eb6;
     text-decoration: underline;
 }
 
@@ -121,7 +121,7 @@
     font-weight: 700;
     cursor: pointer;
 
-    box-shadow: 0 7px 18px rgba(110, 91, 235, 0.25);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.35);
     transition: transform 0.25s ease,
                 box-shadow 0.25s ease,
                 filter 0.25s ease;
@@ -130,7 +130,7 @@
 #login button:hover,
 #create_account button:hover {
     transform: translateY(-3px);
-    box-shadow: 0 11px 25px rgba(110, 91, 235, 0.35);
+    box-shadow: 0 11px 25px rgba(110, 91, 235, 0.4);
     filter: brightness(1.06);
 }
 
@@ -162,9 +162,9 @@
         gap: 15px;
     }
 
-    #login h2,
-    #create_account h2 {
-        font-size: 25px;
+    #login h3,
+    #create_account h3 {
+        font-size: 20px;
     }
 }
 

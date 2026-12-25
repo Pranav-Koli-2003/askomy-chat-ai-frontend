@@ -1,15 +1,19 @@
 * {
     box-sizing: border-box;
 }
+body{
+    background-color: #17181c;
+}
 
 .AskOmy {
+    color-scheme: dark;
     height: 100vh;
     height: 100dvh;
     display: flex;
     flex-direction: column;
     overflow: hidden;
-    background: #ffffff;
-    color: #202123;
+    background: #17181c;
+    color: #ececf1;
     font-family: Inter, Arial, sans-serif;
 }
 
@@ -22,8 +26,8 @@
     align-items: center;
     justify-content: space-between;
     padding: 0 24px;
-    border-bottom: 1px solid #eceef2;
-    background: #ffffff;
+    border-bottom: 1px solid #2b2d35;
+    background: #17181c;
 }
 
 .welcome h3 {
@@ -34,14 +38,14 @@
 }
 
 .welcome h3 span {
-    color: #7564ee;
+    color: #9d8fff;
 }
 
 .welcome-status {
     display: flex;
     align-items: center;
     gap: 8px;
-    color: #777d8a;
+    color: #9a9fac;
     font-size: 12px;
 }
 
@@ -69,8 +73,8 @@
     display: flex;
     flex-direction: column;
     padding: 20px 14px 14px;
-    background: #f7f7fa;
-    border-right: 1px solid #e9eaf0;
+    background: #1e1f25;
+    border-right: 1px solid #2d2f38;
     overflow-y: auto;
 }
 
@@ -101,7 +105,7 @@
 
 .sidebar-brand p {
     margin: 0;
-    color: #888c98;
+    color: #9599a6;
     font-size: 11px;
 }
 
@@ -117,7 +121,7 @@
     border: 1px solid transparent;
     border-radius: 10px;
     background: transparent;
-    color: #424552;
+    color: #c9cbd6;
     font-size: 13px;
     font-weight: 550;
     text-align: left;
@@ -126,20 +130,20 @@
 }
 
 .sidebar-button:hover {
-    background: #eaeaf3;
-    border-color: #e1e1ed;
+    background: #2b2c36;
+    border-color: #363845;
 }
 
 .new-chat-button {
-    background: #ffffff;
-    border-color: #e5e5ed;
-    color: #333344;
-    box-shadow: 0 2px 5px #1f293708;
+    background: #272831;
+    border-color: #383a46;
+    color: #e6e6f0;
+    box-shadow: 0 2px 5px #00000040;
 }
 
 .new-chat-button:hover {
-    background: #efedff;
-    border-color: #d7d0ff;
+    background: #322e52;
+    border-color: #52489a;
 }
 
 .button-icon {
@@ -153,7 +157,7 @@
 
 .history-heading {
     padding: 27px 10px 12px;
-    color: #999ba7;
+    color: #858896;
     font-size: 10px;
     font-weight: 750;
     letter-spacing: 1.2px;
@@ -168,7 +172,7 @@
 .sidebar-bottom {
     margin-top: auto;
     padding-top: 12px;
-    border-top: 1px solid #e7e7ee;
+    border-top: 1px solid #30323c;
 }
 
 .setting-button {
@@ -182,7 +186,7 @@
     min-width: 0;
     min-height: 0;
     overflow: auto;
-    background: #ffffff;
+    background: #17181c;
 }
 
 /* Popup background */
@@ -195,7 +199,7 @@
     align-items: center;
     justify-content: center;
     padding: 20px;
-    background: rgba(19, 22, 35, 0.48);
+    background: rgba(0, 0, 0, 0.66);
     backdrop-filter: blur(5px);
     animation: overlayFade 0.18s ease-out;
 }
@@ -210,10 +214,10 @@
     display: flex;
     flex-direction: column;
     overflow: hidden;
-    border: 1px solid #e8e8f0;
+    border: 1px solid #353744;
     border-radius: 20px;
-    background: #ffffff;
-    box-shadow: 0 24px 90px #00000025;
+    background: #212229;
+    box-shadow: 0 24px 90px #00000080;
     animation: popupEnter 0.22s ease-out;
 }
 
@@ -223,12 +227,12 @@
     align-items: center;
     justify-content: space-between;
     padding: 0 21px;
-    border-bottom: 1px solid #ededf2;
+    border-bottom: 1px solid #31333d;
 }
 
 .popup-header h2 {
     margin: 0;
-    color: #252638;
+    color: #ececf4;
     font-size: 17px;
     font-weight: 700;
 }
@@ -240,15 +244,15 @@
     place-items: center;
     border: none;
     border-radius: 9px;
-    background: #f4f4f7;
-    color: #555766;
+    background: #2d2e37;
+    color: #b9bbc8;
     font-size: 25px;
     cursor: pointer;
 }
 
 .popup-close:hover {
-    background: #e8e7f1;
-    color: #252638;
+    background: #3a3b48;
+    color: #ffffff;
 }
 
 .popup-content {
@@ -366,7 +370,7 @@
         gap: 8px;
         padding: 10px 12px 8px;
         border-right: none;
-        border-bottom: 1px solid #e9eaf0;
+        border-bottom: 1px solid #2d2f38;
         overflow: visible;
     }
 
@@ -406,8 +410,8 @@
         min-height: 44px;
         margin: 0;
         border-radius: 12px;
-        border-color: #e5e5ed;
-        background: #fff;
+        border-color: #383a46;
+        background: #272831;
     }
 
     .AskOmy .Ai .history-heading {
@@ -444,8 +448,8 @@
     }
 
     .AskOmy .Ai .chat-item:not(.selected) {
-        background: #fff;
-        border-color: #e5e5ed;
+        background: #272831;
+        border-color: #383a46;
     }
 
     .AskOmy .Ai .chat-item:hover,

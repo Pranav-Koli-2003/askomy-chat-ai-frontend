@@ -54,7 +54,8 @@ function Login() {
         <>
             {page ? (
                 <form onSubmit={create_user} id="create_account">
-                    <h2>Create Account</h2>
+                    <h1> AskOmy AiChat </h1>
+                    <h3>Create Account</h3>
 
                     <input
                         type="text"
@@ -91,7 +92,8 @@ function Login() {
                 </form>
             ) : (
                 <form onSubmit={login_user} id="login">
-                    <h2>Login</h2>
+                    <h1> AskOmy AiChat </h1>
+                    <h3>Login</h3>
 
                     <input
                         type="email" 

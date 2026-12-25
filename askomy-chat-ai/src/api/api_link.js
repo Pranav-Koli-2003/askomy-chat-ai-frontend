@@ -1,6 +1,8 @@
 import { getToken, deleteToken } from "./token";
 
-const BASE_URL = "http://127.0.0.1:8000/api";
+//const BASE_URL = "http://127.0.0.1:8000/api";
+
+const BASE_URL = "https://askomy-chat-ai-backend.onrender.com/api";
 
 // Read JSON safely. Django/Gemini errors sometimes return HTML instead of JSON.
 async function request(path, options = {}) {
